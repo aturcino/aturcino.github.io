@@ -1,0 +1,6 @@
+title: aturcino
+description: Short posts on what I'm building and learning
+url: https://aturcino.github.io
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-feed
